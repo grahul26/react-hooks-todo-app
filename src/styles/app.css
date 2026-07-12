@@ -1,0 +1,105 @@
+/* Reset */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+/* Body */
+
+body{
+    background:#f4f4f4;
+}
+
+/* Container */
+
+.container{
+    width:500px;
+    margin:40px auto;
+    background:white;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 2px 10px rgba(0,0,0,0.2);
+}
+
+/* Heading */
+
+h1{
+    text-align:center;
+    color:#0d6efd;
+    margin-bottom:20px;
+}
+
+/* Input */
+
+input{
+    width:70%;
+    padding:10px;
+    border:1px solid #ccc;
+    border-radius:5px;
+    margin-right:10px;
+}
+
+/* Buttons */
+
+button{
+    padding:10px 15px;
+    border:none;
+    border-radius:5px;
+    background:#0d6efd;
+    color:white;
+    cursor:pointer;
+    margin:5px;
+}
+
+button:hover{
+    background:#084298;
+}
+
+/* Todo Item */
+
+.todo-item{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:10px;
+    margin-top:15px;
+    border-bottom:1px solid #ddd;
+}
+
+.todo-item span{
+    font-size:18px;
+}
+
+/* Active Todos */
+
+h3{
+    margin-top:20px;
+    text-align:center;
+}
+
+/* Responsive */
+
+@media(max-width:600px){
+
+    .container{
+        width:95%;
+    }
+
+    input{
+        width:100%;
+        margin-bottom:10px;
+    }
+
+    button{
+        width:100%;
+    }
+
+    .todo-item{
+        flex-direction:column;
+        gap:10px;
+    }
+
+}
